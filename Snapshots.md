@@ -9,3 +9,7 @@ As you can see from the image above when the new email address is changed dbt ha
 * Snapshots live in the snapshots folder
 * Can be used with timestamp: Unique key and updated at field is needed in src model
 * Check: Any change to a column or all columns will be picked up as an update
+
+Execute snapshot yml files in the terminal as 'dbt snapshot' 
+
+Check airbnb/snapshots/raw_hosts_snapshot.yml file in VS Code
