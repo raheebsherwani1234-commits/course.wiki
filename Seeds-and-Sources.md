@@ -6,3 +6,5 @@
 Use DBT Compile command in terminal to be able to check all connections are working 
 
 Check airbnb/models/sources.yml file to see how the sources works 
+
+* Check source freshness checks: This is code which checks the freshness of the data. Check SOURCES.YML file for code
